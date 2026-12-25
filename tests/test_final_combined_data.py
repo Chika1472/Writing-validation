@@ -348,7 +348,7 @@ def test_outputs_are_create_only_and_never_overwritten(tmp_path: Path) -> None:
     payload, train, validation, output, manifest, _, _ = _build(
         tmp_path,
         [_line(_row("GWGR2300000001"))],
-        [_line(_row("GWGR2400000002"))],
+        [_line(_row("GWGR2400000002", essay="다른 본문"))],
     )
     output_before = output.read_bytes()
     manifest_before = manifest.read_bytes()
